@@ -191,7 +191,7 @@ DIVIDE(
 | `Provider_Claim_Freq` | Number | Total number of claims submitted by that `Provider_ID` (6 to 29). | 
 | `Unpaid_Balance` | Decimal | Remaining unpaid balance (`Claim_Amount - Paid_Amount`, ranging from \$0 to \$7,333.68). | 
 
-## 📈 Dashboard Overview (Excel & Power BI)
+## 📈 Dashboard Overview (Power BI)
 
 The interactive dashboards are structured into three analytical views to give fraud investigators both a macro overview and claim-level drill-down capability:
 
@@ -207,26 +207,21 @@ The interactive dashboards are structured into three analytical views to give fr
 
 ## 🖼️ Dashboard Previews & Screenshots
 
-> **Note:** Replace the image paths below (`images/...`) with your uploaded dashboard screenshot filenames in your repository.
 
 ### 1. Power BI Interactive Fraud Analytics Dashboard
 *Overview of KPI cards, fraud risk distribution, weekend service trends, and high-cost procedure breakdowns.*
 
-![Power BI Dashboard Overview](images/powerbi_dashboard_overview.png)
+<img width="577" height="326" alt="image" src="https://github.com/user-attachments/assets/d9e241a0-edcf-4522-8e33-6ee35efba330" />
 
 ---
 
-### 2. Power BI Anomaly & Provider Drill-Down View
+### 2. Power BI Key Findinga And Strategic Actions
 *Detailed analysis of duplicate claims, unpaid balances, and high-frequency provider/patient outliers.*
 
-![Power BI Anomaly Analysis](images/powerbi_anomaly_view.png)
+<img width="572" height="322" alt="image" src="https://github.com/user-attachments/assets/3c0ebbfa-71a7-4472-be59-bd2a85679178" />
+
 
 ---
-
-### 3. Microsoft Excel Summary & Pivot Dashboard
-*Excel-based KPI summary and dynamic pivot charts built on the preprocessed 23-column dataset.*
-
-![Excel Dashboard](images/excel_dashboard.png)
 
 ## 🔍 Key Analytical Insights
 
