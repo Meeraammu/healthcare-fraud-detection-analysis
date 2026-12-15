@@ -1,4 +1,4 @@
-# healthcare-fraud-detection-analysis
+# healthcare-fraud-detection-analysis Mini Project
 Healthcare insurance claims preprocessing and fraud risk analytics using Excel and Power BI to uncover high-cost, duplicate, and weekend billing anomalies.
 # Healthcare Fraud Detection & Claims Analysis
 
